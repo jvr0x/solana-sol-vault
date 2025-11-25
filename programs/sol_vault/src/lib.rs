@@ -7,7 +7,6 @@ use anchor_lang::prelude::*;
 
 pub use constants::*;
 pub use instructions::*;
-pub use state::*;
 
 declare_id!("Afud3vbjgWYm8ySXuH1P1Ln5aDnbxDD2aZgYZpkeTMRG");
 
@@ -15,7 +14,10 @@ declare_id!("Afud3vbjgWYm8ySXuH1P1Ln5aDnbxDD2aZgYZpkeTMRG");
 pub mod sol_vault {
     use super::*;
 
-    pub fn initialize(ctx: Context<Initialize>) -> Result<()> {
-        initialize::handler(ctx)
+    pub fn deposit(ctx: Context<VaultAction>, amount: u64) -> Result<()> {
+        deposit::handler(ctx, amount)
+    }
+    pub fn withdraw(ctx: Context<VaultAction>) -> Result<()> {
+        withdraw::handler(ctx)
     }
 }

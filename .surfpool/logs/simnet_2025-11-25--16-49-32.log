@@ -1,0 +1,19 @@
+[2025-11-25--16-49-32 INFO actix_server::builder] starting 5 workers
+[2025-11-25--16-49-32 INFO actix_server::server] Tokio runtime found; starting in existing Tokio runtime
+[2025-11-25--16-49-32 INFO actix_server::server] starting service: "actix-web-service-127.0.0.1:18488", workers: 5, listening on: 127.0.0.1:18488
+[2025-11-25--16-49-33 INFO parity_ws] Listening for new connections on 127.0.0.1:8900.
+[2025-11-25--16-49-34 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:62100.
+[2025-11-25--16-49-34 INFO actix_web::middleware::logger] 127.0.0.1 "GET /config HTTP/1.1" 200 166 "http://127.0.0.1:18488/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36" 0.000304
+[2025-11-25--16-49-34 INFO txtx::svm::deploy_program] [Recovery Instructions] - An ephemeral authority account will be created and funded to write to the buffer account.
+[2025-11-25--16-49-34 INFO txtx::svm::deploy_program] [Recovery Instructions] - Please save the following information in case the deployment fails and the account needs to be recovered:
+[2025-11-25--16-49-34 INFO txtx::svm::deploy_program] [Recovery Instructions] - Ephemeral authority public key: 7km8L8Fmnbff74AoSJYJxMttwp6tsXuBJpaRvcYRLLJs
+[2025-11-25--16-49-34 INFO txtx::svm::deploy_program] [Recovery Instructions] - Ephemeral authority secret key: [169, 97, 147, 161, 182, 83, 182, 115, 241, 69, 182, 0, 132, 145, 125, 250, 112, 180, 4, 92, 70, 211, 123, 230, 94, 91, 36, 179, 13, 247, 43, 106, 100, 91, 253, 125, 182, 129, 154, 39, 198, 230, 29, 68, 169, 88, 235, 252, 41, 117, 12, 92, 68, 126, 101, 94, 63, 67, 19, 111, 224, 200, 3, 208]
+[2025-11-25--16-49-34 INFO txtx::svm::deploy_program] Account Created - Ephemeral authority account created and funded to write to buffer
+[2025-11-25--16-49-34 INFO txtx::svm::deploy_program] [Recovery Instructions] - Creating program buffer account at pubkey HtRoKXMRVzw11gDwQH69M5yCUZHQunf1GuQ7DJxCC1CY
+[2025-11-25--16-49-35 INFO txtx::svm::deploy_program] Account Created - Program buffer account created
+[2025-11-25--16-49-36 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:62689.
+[2025-11-25--16-49-36 INFO txtx::svm::deploy_program] Buffer Ready - Writing to buffer account is complete
+[2025-11-25--16-49-37 INFO txtx::svm::deploy_program] Program Created - Program Afud3vbjgWYm8ySXuH1P1Ln5aDnbxDD2aZgYZpkeTMRG has been deployed
+[2025-11-25--16-49-38 INFO txtx::svm::deploy_program] Complete - Ephemeral authority account closed and leftover funds returned to payer
+[2025-11-25--16-49-45 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:62720.
+[2025-11-25--16-49-46 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:62727.
